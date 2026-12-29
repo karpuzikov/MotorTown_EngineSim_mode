@@ -13,7 +13,7 @@ include(FetchContent)
 # profiles. FetchContent keeps the checkout inside the build directory.
 FetchContent_Declare(mtes_engine_sim
     GIT_REPOSITORY https://github.com/karpuzikov/engine-sim.git
-    GIT_TAG 95a0db56b4a7240026c8e5e521e9d8418997dc45
+    GIT_TAG 33441b98906d93d156bd37d1b5272c6688ecb90b
     GIT_SUBMODULES_RECURSE TRUE)
 FetchContent_GetProperties(mtes_engine_sim)
 if(NOT mtes_engine_sim_POPULATED)
